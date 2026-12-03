@@ -5,7 +5,7 @@ if [[ ${1:-} == --help || ${1:-} == -h ]]; then
   exit 0
 fi
 if [[ $(uname -s) != Darwin || $(uname -m) != arm64 ]]; then
-  printf '%s\n' 'STOP: 只支持Apple芯片Mac；Windows/Linux未验证' 'NEXT: 使用Apple芯片Mac，其他平台参阅上游说明'
+  printf '%s\n' 'STOP: 这些脚本只能在Apple芯片Mac上运行' 'NEXT: Windows电脑请照 docs/搭建指南.md 里“用 Windows 电脑”一节手动执行；Linux没有验证过'
   exit 1
 fi
 missing=()
