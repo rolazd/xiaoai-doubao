@@ -36,6 +36,7 @@ struct Realtime {
   // Seeduplex (protocol = v3) without the identity Service only.
   std::string websearch_api_key;  // empty: built-in web search off
   RealtimePreset preset;
+  std::string relay_origin;  // Empty keeps the direct voice connection.
 
   std::map<std::string, std::string> request_headers() const;
 };
