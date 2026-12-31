@@ -56,7 +56,7 @@ int main() {
   assert(current.wakeup.kws_agc);
   assert(current.wakeup.s32_shift == 16);
   assert(current.wakeup.input_channel == -1);
-  assert(current.wakeup.kws_threshold == 0.10f);
+  assert(current.wakeup.kws_threshold == 0.035f);
   assert(current.wakeup.kws_num_threads==2);
   Config relay = current;
   relay.conversation.duplex_mode = "full";
