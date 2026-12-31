@@ -1,5 +1,14 @@
 # Switch between Doubao and Gemini Live on a LAN
 
+> **用之前先看**
+>
+> - 这部分由网友 [lazyalex616](https://github.com/lazyalex616) 贡献，仓库作者没有在真机上验证过。v0.1.0 安装包里没有它，要自己编译 main 才能用。
+> - **Gemini 只给成年人用。** 谷歌的[附加条款](https://ai.google.dev/gemini-api/terms)要求使用者满 18 岁，不能用在面向 18 岁以下、或者他们很可能会用到的服务里，而且只能在[开放地区](https://ai.google.dev/gemini-api/docs/available-regions)使用（2026 年 12 月 31 日查看时，列表里没有中国大陆）。能不能用，请自己对照条款确认。音箱是给孩子用的，请选豆包。
+> - 选 Gemini 时，说的话会发给谷歌。
+> - 接上网关后不能开记忆后台，认孩子、家长页和儿童英语玩伴的提示词都不起作用。
+> - 面板没有登录，同一个局域网里的人都能改设置，只在自己信得过的家庭网络里用。
+> - 面板上的“唤醒灵敏度”暂时不起作用，要等 [#20](https://github.com/rolazd/xiaoai-doubao/pull/20) 改好。
+
 This optional gateway serves one speaker. The speaker still handles wake detection and playback. It sends a v3 WebSocket stream to the gateway, which opens one connection to the selected provider for that conversation. Switching models takes effect on the next call. The existing direct connection works without this directory.
 
 ## Run the gateway

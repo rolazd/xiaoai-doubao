@@ -69,10 +69,12 @@
 - 手动操作步骤：[docs/搭建指南.md](docs/搭建指南.md)；火山引擎开通和看账单：[docs/火山引擎开通.md](docs/火山引擎开通.md)
 - 给 AI 助手的说明：[AGENTS.md](AGENTS.md)
 - 想支持别的型号或 Windows，欢迎在 Issues 里讨论，也欢迎提交代码。只有 Windows 电脑的，看[搭建指南](docs/搭建指南.md)里"用 Windows 电脑"一节，已有网友在 Windows 11 上装成功。
+- 可选：[panel/](panel/README.md) 是网友 [lazyalex616](https://github.com/lazyalex616) 贡献的局域网面板，可以切换豆包和 Gemini Live。作者没有在真机上验证过，要自己编译音箱程序才能用。Gemini 只给成年人用，用之前先看里面的说明。
 
 ```
 xiaoai-plus/   音箱端程序（C++，交叉编译后在音箱上运行）
 server/        记忆后台和家长页（Python）
+panel/         可选的局域网面板，切换豆包和 Gemini Live（网友贡献）
 setup/         分步改装脚本
 docs/          原理、移植、搭建指南、火山引擎开通
 ```
